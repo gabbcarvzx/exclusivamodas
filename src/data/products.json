@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": "vestido-midi-aurora",
+      "name": "Vestido Midi Aurora",
+      "category": "Vestidos",
+      "description": "Modelagem feminina com caimento leve, ideal para produções elegantes durante o dia ou a noite.",
+      "image": "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=1200&q=85",
+      "featured": true,
+      "popular": true,
+      "isNew": true
+    },
+    {
+      "id": "conjunto-linho-belle",
+      "name": "Conjunto Linho Belle",
+      "category": "Conjuntos",
+      "description": "Conjunto sofisticado para uma rotina chic, com acabamento limpo e visual contemporâneo.",
+      "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1200&q=85",
+      "featured": true,
+      "popular": true,
+      "isNew": false
+    },
+    {
+      "id": "blusa-acetinada-perola",
+      "name": "Blusa Acetinada Pérola",
+      "category": "Blusas",
+      "description": "Textura delicada e brilho sutil para elevar jeans, alfaiataria e saias midi.",
+      "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1200&q=85",
+      "featured": false,
+      "popular": true,
+      "isNew": true
+    },
+    {
+      "id": "short-alfaiataria-rose",
+      "name": "Short Alfaiataria Rose",
+      "category": "Shorts",
+      "description": "Peca versatil com cintura marcada, perfeita para looks casuais com acabamento premium.",
+      "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1200&q=85",
+      "featured": false,
+      "popular": true,
+      "isNew": false
+    },
+    {
+      "id": "vestido-floral-serena",
+      "name": "Vestido Floral Serena",
+      "category": "Vestidos",
+      "description": "Estampa delicada, movimento e frescor para ocasiões especiais e encontros de fim de semana.",
+      "image": "https://images.unsplash.com/photo-1520975661595-6453be3f7070?auto=format&fit=crop&w=1200&q=85",
+      "featured": true,
+      "popular": false,
+      "isNew": true
+    },
+    {
+      "id": "conjunto-urban-chic",
+      "name": "Conjunto Urban Chic",
+      "category": "Conjuntos",
+      "description": "Composição moderna para mulheres que querem praticidade sem abrir mão da elegância.",
+      "image": "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1200&q=85",
+      "featured": false,
+      "popular": true,
+      "isNew": false
+    },
+    {
+      "id": "blusa-canelada-essence",
+      "name": "Blusa Canelada Essence",
+      "category": "Blusas",
+      "description": "Base indispensavel para montar looks minimalistas, confortaveis e alinhados.",
+      "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=85",
+      "featured": true,
+      "popular": false,
+      "isNew": false
+    },
+    {
+      "id": "look-novo-editorial",
+      "name": "Look Editorial Roselle",
+      "category": "Novidades",
+      "description": "Seleção nova com proposta fashionista para quem acompanha tendências e valoriza exclusividade.",
+      "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1200&q=85",
+      "featured": true,
+      "popular": true,
+      "isNew": true
+    }
+  ]
+}
